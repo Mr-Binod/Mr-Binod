@@ -1,4 +1,11 @@
 ## Hi there 👋
+<a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=Mr-Binod&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/Mr-Binod"
+  width="600"
+  height="300"
+/>
+</a>
 
 <!--
 **Mr-Binod/Mr-Binod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
